@@ -6,6 +6,9 @@ Portage 51 is an open-source research and development organization focused on si
 
 We build reusable software, tools, and educational resources that support research, learning, and innovation.
 
+![License: GPLv3](https://img.shields.io/badge/license-GPLv3-blue)
+![Open Source](https://img.shields.io/badge/Open%20Source-Yes-success)
+
 ### Areas of Focus
 
 - 🧠 Artificial Intelligence
